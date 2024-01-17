@@ -26,9 +26,15 @@ export fn Game_IsKeyPressed(key: Key) bool = {
 };
 
 @symbol("Game_GetActor") fn _Game_GetActor(id: const *c::char) nullable *Actor;
-
 export fn Game_GetActor(id: str) nullable *Actor = {
 	const i = c::fromstr(id);
 	defer free(i);
 	return _Game_GetActor(i);
+};
+
+@symbol("Game_GetAudio") fn _Game_GetAudio(id: const *c::char) nullable *Audio;
+export fn Game_GetAudio(id: str) nullable *Audio = {
+	const i = c::fromstr(id);
+	defer free(i);
+	return _Game_GetAudio(i);
 };
