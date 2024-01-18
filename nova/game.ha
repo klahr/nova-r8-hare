@@ -4,11 +4,15 @@ use fmt;
 use types::c;
 
 export @symbol("Game_Init") fn Game_Init() int;
-export @symbol("Game_Run") fn Game_Run() int;
 export @symbol("Game_Shutdown") fn Game_Shutdown() int;
 export @symbol("Game_FrameDeltaTime") fn Game_FrameDeltaTime() f32;
 export @symbol("Game_GetMousePosition") fn Game_GetMousePosition() Vec2;
 export @symbol("Game_GetActiveScene") fn Game_GetActiveScene() nullable *Scene;
+
+@symbol("Game_Run") fn _Game_Run() int;
+export fn Game_Run() bool = {
+	return _Game_Run() > 0;
+};
 
 @symbol("Game_LoadResources") fn _Game_LoadResources(filename: const *c::char) int;
 export fn Game_LoadResources(filename: str) int = {
