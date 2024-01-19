@@ -65,7 +65,7 @@ nova-r8-tutorials
 ├── assets
 │   ├── resources.json
 │   └── triangle.png
-└── main.cc
+└── main.ha
 ```
 Define the texture in `assets/resources.json`:
 ```json
