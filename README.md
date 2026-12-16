@@ -16,7 +16,7 @@ This library comprises Hare bindings for the [Nova r8][nova-r8] game engine.
 1. Adhere to the installation guidelines for installing the essential [Nova r8][nova-r8] library.
 2. Clone this repository and install using the Makefile.
 ```bash
-$ git clone git@git.sr.ht:~klahr/nova-r8-hare
+$ git clone git@github.com:klahr/nova-r8-hare
 $ cd nova-r8-hare
 $ sudo make install
 ```
@@ -63,9 +63,9 @@ $ ./my-game
 Refer to the [Nova r8][nova-r8] project for comprehensive references.
 
 ## Maintainers
-[~klahr](https://sr.ht/~klahr)
+[~klahr](https://github.com/klahr)
 
 ## Contributing
 We enthusiastically encourage and welcome contributions.
 
-[nova-r8]: https://git.sr.ht/~klahr/nova-r8
+[nova-r8]: https://github.com/klahr/nova-r8
